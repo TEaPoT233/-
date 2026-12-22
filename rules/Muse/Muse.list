@@ -1,0 +1,37 @@
+# NAME: Muse
+# AUTHOR: TEaPoT233
+# VERSION: 0.1.0
+# UPDATED: 2026-12-22
+# FORMAT: Surge RULE-SET (not DOMAIN-SET)
+# REPO: https://github.com/TEaPoT233/-/tree/main/rules/Muse
+# RULES: 11
+# No MITM required. Select your own policy when importing.
+# Place above general Meta/Facebook rules.
+# Scope: Muse and Meta AI domains; not an app-exclusive traffic classifier.
+# Static validation only; iOS app testing is pending.
+
+# Muse, Meta AI, and related AI services
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,vibes.ai
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
+
+# User-generated content and agent runtime
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+
+# Shared Meta authentication; may affect sign-in to other Meta services.
+DOMAIN-SUFFIX,auth.meta.com
+
+# Broad shared Facebook, Instagram and CDN domains are intentionally omitted.
+# Keep existing Meta/Facebook rules for those endpoints.
+# If Muse reports connection or sign-in failures, inspect Surge's request log
+# before adding shared domains. Web CSP entries are not proof of iOS usage.
+# References:
+# https://github.com/MetaCubeX/meta-rules-dat
+# https://git.awo.design/aw/meta-rules-dat/src/branch/meta/geo/geosite/classical/meta-ai.list
+# https://urlscan.io/result/01a22920-8eae-71c3-a825-1002beb0ec91/
